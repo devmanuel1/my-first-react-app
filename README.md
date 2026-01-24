@@ -2,6 +2,14 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Screenshot
+
+![](src/screenshot.png)
+
+## Text file
+
+The .txt file containing the answers to the questions can be found [here](techyjaunt-week-9-assignment.txt)
+
 ## Available Scripts
 
 In the project directory, you can run:

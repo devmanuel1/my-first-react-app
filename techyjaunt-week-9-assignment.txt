@@ -1,0 +1,43 @@
+1. An arrow function is a shorter way of writing functions in JavaScript. It was introduced in ES6.
+
+E.g. instead of writing something like this:
+
+function adder(a, b) {
+  return a + b;
+}
+
+We can write it like this: 
+
+const adder = (a, b) => a + b;
+
+Although, we always have to declare it as a constant unlike the other way of writing functions
+where we can just use 'function' to create it.
+
+
+2. Destructuring is used to take values from an array or object and assign them to variables.
+
+E.g.
+
+const numbers = [22, 48, 56];
+
+const [num1, num2, num3] = numbers;
+
+
+3. The spread operator is used to expand an array into another place. It can also be used to make a copy of an array.
+
+E.g.
+
+const numbers = [22, 48, 56];
+
+const numbers2 = [73, 39, 4, ...numbers];
+
+const numbers2Copy = [...numbers2];
+
+
+4. age >= 18 ? 'Is an adult' : 'Is not an adult';
+
+
+5. A map method is being called on the names array. The result of the map method is being saved to a new array named
+greetings. The map method loops through the names array and attaches the string 'Hello' to each element in the names array
+as specified in the function passed in to the map method, then adds it as an element to the newly created greetings array.
+So, the greetings array should end up being ['Hello Alice', 'Hello Bob'].
